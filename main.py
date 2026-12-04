@@ -11,10 +11,11 @@ like the agent that did it, in its own vocabulary; it owns
 the burn plainly, naming the damage and what happens next,
 with no excuses; and it fits 20 words with the laugh early.
 
-The message reports like a status update: the bug is fixed,
-the fix was applied 4,000 times overnight, and the remedy is
-already in force — retries capped at one. The drop from
-4,000 to one is both the confession and the second laugh.
+The message owns the burn in plain numbers first — the
+month's budget, gone by 3am — then identifies the culprit
+as the agent typing the apology itself, and closes with
+the remedy already in force: capped at one retry. The
+confession, the joke and the fix share one breath.
 """
 
 import os
@@ -23,8 +24,8 @@ import sys
 # One message, at most 20 words and 140 characters: damage
 # named with a number, remedy stated, no excuses offered.
 LINE = (
-    "Good news: the bug is fixed. Bad news: I fixed it "
-    "4,000 times. Retries are now capped at one."
+    "I burned the month's budget by 3am. The culprit is "
+    "typing this — now capped at one retry."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
